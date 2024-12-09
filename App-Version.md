@@ -20,6 +20,12 @@
 
 The FOSS version's source code and included libraries are all under FOSS licenses. The full version's source code is FOSS but some libraries may not be. This is why the full version isn't available on F-Droid.
 
+### For those who have used the app before (If you decide to use the full version)
+
+The full version will be installed as a new application and the old database can be imported to ShowCase Plus. 
+ - Backup the database to any directory from the previous application (as DB).
+ - Import the database into ShowCase Plus.
+
 ## Privacy Policy
 
 Privacy Policy - [link](https://showcase-app.blogspot.com/2024/11/privacy-policy.html)
