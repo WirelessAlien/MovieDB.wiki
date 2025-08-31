@@ -28,8 +28,4 @@ The full version will be installed as a new application and the old database can
 
 ## Privacy Policy
 
-Privacy Policy - [link](https://showcase-app.blogspot.com/2024/11/privacy-policy.html)
-
-## License
-
-Distributed under the GPL-3 License. See [GPL-3 License](https://www.gnu.org/licenses/gpl-3.0.txt) for more information.
+[Privacy Policy](https://showcase-app.blogspot.com/2024/11/privacy-policy.html)
