@@ -1,1 +1,1 @@
-Welcome to the MovieDB wiki!
+Welcome to the **ShowCase** wiki!
