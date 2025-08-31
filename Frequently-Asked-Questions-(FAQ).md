@@ -1,5 +1,3 @@
-# Frequently Asked Questions (FAQ)
-
 ### Why am I not receiving notifications for saved media?
 
 Some device manufacturers, such as Xiaomi, have strict policies that restrict applications from running in the background to conserve power. To ensure you receive notifications, you may need to adjust your device's settings. Please try the following:
