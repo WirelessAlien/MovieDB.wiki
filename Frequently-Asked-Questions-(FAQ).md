@@ -44,10 +44,6 @@ For more detailed tracking, you can click **"Show More"** below the current/upco
 
 Yes, You can enable a setting in the app's **Settings** to automatically add newly aired episodes to the shows you have saved. This helps you keep your library up-to-date without manual searching.
 
-### Can I receive app updates within the app?
-
-Yes, You can opt-in to receive app updates directly within the application through the app's **Settings**. When a new version is available on GitHub, the app will notify you and allow you to download and install it.
-
 ### Which sync provider should I use?
 
 The app offers several sync providers to manage your data, each with different features. Here are our recommendations:
