@@ -5,12 +5,12 @@
 | Application ID        | `com.wirelessalien.android.moviedb.full`           | `com.wirelessalien.android.moviedb`      |
 | Application Name      | ShowCase Plus                                          | ShowCase                            |
 | Google Drive Backup   | Included                                          | Not included                             |
-| Additional Libraries  | `credentials-play-services-auth`, `google-api-services-drive` | Not included                             |
+| Additional Libraries  | `credentials-play-services-auth`, `google-api-services-drive`, `google-play-billing` | Not included                             |
 
 ## Download
 
 - **FOSS Version**: Available on [F-Droid](https://f-droid.org/packages/com.wirelessalien.android.moviedb/) and [Releases Section](https://github.com/WirelessAlien/MovieDB/releases/latest)
-- **Full Version**: Download the latest APK from the [Releases Section](https://github.com/WirelessAlien/MovieDB/releases/latest)
+- **Full Version**: Download the latest APK from the [Releases Section](https://github.com/WirelessAlien/MovieDB/releases/latest) and [Google Play](https://play.google.com/store/apps/details?id=com.wirelessalien.android.moviedb.full)
 
 ## Recommendation
 
