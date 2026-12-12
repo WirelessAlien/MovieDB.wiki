@@ -3,7 +3,7 @@
 | Feature/Aspect         | Full Version                                      | FOSS Version                             |
 |-----------------------|---------------------------------------------------|-----------------------------------------|
 | Application ID        | `com.wirelessalien.android.moviedb.full`           | `com.wirelessalien.android.moviedb`      |
-| Application Name      | ShowCase Plus                                          | ShowCase                            |
+| Application Name      | ShowCase +                                          | ShowCase                            |
 | Google Drive Backup   | Included                                          | Not included                             |
 | Additional Libraries  | `credentials-play-services-auth`, `google-api-services-drive`, `google-play-billing` | Not included                             |
 
@@ -22,9 +22,9 @@ The FOSS version's source code and included libraries are all under FOSS license
 
 ### For those who have used the app before (If you decide to use the full version)
 
-The full version will be installed as a new application and the old database can be imported to ShowCase Plus. 
+The full version will be installed as a new application and the old database can be imported to ShowCase +. 
  - Backup the database to any directory from the previous application (as DB).
- - Import the database into ShowCase Plus.
+ - Import the database into ShowCase +.
 
 ## Privacy Policy
 
